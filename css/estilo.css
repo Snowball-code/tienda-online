@@ -1,0 +1,54 @@
+/* css/estilo.css */
+body {
+    background-color: #f8f9fa;
+}
+
+/* Tarjetas de productos */
+.card-producto {
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 100%;
+}
+.card-producto:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.card-producto img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Precio con descuento */
+.precio-original {
+    text-decoration: line-through;
+    color: #aaa;
+    font-size: 0.9em;
+}
+.precio-final {
+    color: #dc3545;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* Panel admin */
+.sidebar {
+    min-height: calc(100vh - 56px);
+    background: #212529;
+}
+.sidebar .nav-link {
+    color: #adb5bd;
+    padding: 10px 20px;
+}
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    color: #fff;
+    background: #343a40;
+}
+
+/* Badge carrito en navbar */
+.navbar .badge {
+    font-size: 0.65em;
+    vertical-align: top;
+}
+
+/* Alertas flash */
+.alert { border-radius: 8px; }
